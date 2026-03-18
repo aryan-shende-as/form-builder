@@ -1,0 +1,64 @@
+{
+  "configuration": {
+    "className": "com.liferay.object.admin.rest.dto.v1_0.ObjectDefinition",
+    "parameters": {
+      "createStrategy": "UPSERT",
+      "updateStrategy": "UPDATE"
+    }
+  },
+  "items": [
+    {
+      "active": true,
+      "label": {
+        "en_US": "Form Definition"
+      },
+      "name": "FormDefinition",
+      "pluralLabel": {
+        "en_US": "Form Definitions"
+      },
+      "scope": "company",
+      "objectFields": [
+        {
+          "businessType": "Text",
+          "label": {
+            "en_US": "Form Key"
+          },
+          "name": "formKey",
+          "required": true
+        },
+        {
+          "businessType": "Text",
+          "label": {
+            "en_US": "Form Name"
+          },
+          "name": "formName",
+          "required": true
+        },
+        {
+          "businessType": "Text",
+          "label": {
+            "en_US": "Form Name Marathi"
+          },
+          "name": "formNameMr",
+          "required": false
+        },
+        {
+          "businessType": "Text",
+          "label": {
+            "en_US": "Form Category"
+          },
+          "name": "formCategory",
+          "required": false
+        },
+        {
+          "businessType": "LongText",
+          "label": {
+            "en_US": "Form Data"
+          },
+          "name": "formData",
+          "required": true
+        }
+      ]
+    }
+  ]
+}

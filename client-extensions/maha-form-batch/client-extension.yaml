@@ -1,0 +1,17 @@
+assemble:
+    - from: batch
+      into: batch
+
+# This defines the "Identity"
+maha-form-batch-oauth:
+    name: Maha Form Batch OAuth
+    type: oAuthApplicationHeadlessServer
+    scopes:
+        - Liferay.Object.Admin.REST.v1_0.ObjectDefinition.everything
+    homePageURL: http://localhost:8080
+
+# This defines the "Action"
+maha-form-batch:
+    name: Maha Form Batch
+    type: batch
+    oAuthApplicationHeadlessServer: maha-form-batch-oauth

@@ -1,0 +1,8 @@
+{
+    "private": true,
+    "workspaces": {
+        "packages": [
+            "client-extensions/form-builder-app"
+        ]
+    }
+}

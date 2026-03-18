@@ -1,0 +1,27 @@
+assemble:
+  - from: dist
+    into: static
+
+maha-form-manager:
+  type: customElement
+  htmlElementName: maha-form-manager
+  name: MahaIT Form Manager
+  portletCategoryName: category.client-extensions
+  instanceable: false
+  cssURLs:
+    - manager-*.css
+  urls:
+    - manager-*.js
+  useESM: true
+
+maha-form-viewer:
+  type: customElement
+  htmlElementName: maha-form-viewer
+  name: MahaIT Form Viewer
+  portletCategoryName: category.client-extensions
+  instanceable: false
+  cssURLs:
+    - viewer-*.css
+  urls:
+    - viewer-*.js
+  useESM: true
